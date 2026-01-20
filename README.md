@@ -1,1 +1,1 @@
-This is a simple cool minecraft inventory highlight
+This is a simple cool minecraft inventory highlight resource pack
